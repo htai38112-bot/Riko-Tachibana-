@@ -1,0 +1,6 @@
+{
+  "name": "StokBarang POS",
+  "description": "Aplikasi manajemen stok barang dan kasir pintar dengan pemindai barcode, cetak label harga, struk, dan ekspor data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
